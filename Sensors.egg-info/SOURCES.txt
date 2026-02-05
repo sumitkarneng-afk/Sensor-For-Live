@@ -1,0 +1,5 @@
+setup.py
+Sensors.egg-info/PKG-INFO
+Sensors.egg-info/SOURCES.txt
+Sensors.egg-info/dependency_links.txt
+Sensors.egg-info/top_level.txt
